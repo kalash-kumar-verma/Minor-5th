@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix VocalSearch Agent latest ",
+  "description": "An AI-powered voice assistant that performs Google searches via Ctrl+Shift shortcut and keeps searches in a synchronized window.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
